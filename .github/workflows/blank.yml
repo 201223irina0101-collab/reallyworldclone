@@ -28,9 +28,10 @@ jobs:
 
       - name: Build plugin
         run: gradle build
+        working-directory: ./ReallyWorldClone
 
       - name: Save JAR
         uses: actions/upload-artifact@v4
         with:
           name: ReallyWorldClone
-          path: build/libs/*.jar
+          path: ReallyWorldClone/build/libs/*.jar
