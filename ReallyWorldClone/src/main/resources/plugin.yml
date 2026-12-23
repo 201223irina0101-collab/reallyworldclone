@@ -1,0 +1,31 @@
+name: ReallyWorldClone
+version: 0.1.0
+main: ru.reallyworld.clone.ReallyWorldClone
+api-version: '1.21'
+author: ChatGPT
+description: Starter core with ranks, warps and protected regions
+commands:
+  grant:
+    description: Give a permanent rank
+    usage: /grant <player> <GOD|DRAGON|IMPERATOR|MAGISTER|WARRIOR|AVENGER|TITAN|PLAYER>
+  rank:
+    description: Show your rank
+  setwarp:
+    description: Create a warp (DRAGON up to 3, GOD unlimited)
+    usage: /setwarp <name>
+  warp:
+    description: Teleport to a warp
+    usage: /warp <name>
+  delwarp:
+    description: Delete a warp
+    usage: /delwarp <name>
+  warps:
+    description: List warps
+  region:
+    description: Region management
+    usage: /region <wand|create|delete|info|list|addmember|removemember>
+permissions:
+  reallyworld.admin:
+    default: op
+  reallyworld.region.bypass:
+    default: op
